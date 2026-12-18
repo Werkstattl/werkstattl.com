@@ -8,7 +8,7 @@ import Layout from "../layouts/Layout.astro";
 import PlayableGame from "../components/PlayableGame.astro";
 import homeRepo from "../assets/images/openblogware-promo.webp";
 import homeGaming from "../assets/images/qdc-promo.webp";
-// import homeSpeech from "../assets/images/nativevoice-promo.webp"; // temporarily hidden from homepage
+import homeSpeech from "../assets/images/nativevoice-promo.webp";
 ---
 
 <Layout title="Werkstattl — Open software from a small workshop">
@@ -148,14 +148,17 @@ import homeGaming from "../assets/images/qdc-promo.webp";
       loadingLabel="Entering the dungeon…"
     />
   </section>
-  {/* NativeVoice block temporarily hidden from the homepage — restore by uncommenting.
-  <section class="feature-card desktop">
+  <section id="nativevoice" class="feature-card desktop">
     <div class="grid gap-4 content-start lg:text-start">
       <p class="eyebrow">Speech</p>
       <h2 class="h2">NativeVoice</h2>
       <p>
-        Private text-to-speech that runs fully on your device &mdash; no cloud,
-        no account.
+        Select text on Android, tap Share and choose NativeVoice to hear it
+        read aloud. Pick from 30 voices in 8 languages, even in airplane mode.
+      </p>
+      <p>
+        Listen for free without ads. Your text stays on your device.
+        Premium lets you save audio as a WAV file.
       </p>
       <div class="actions">
         <a
@@ -165,6 +168,8 @@ import homeGaming from "../assets/images/qdc-promo.webp";
           <GooglePlay />
           Google Play
         </a>
+        <a class="btn btn-secondary" href="/legal/nativevoice-privacy/">Privacy</a>
+        <a class="btn btn-secondary" href="/legal/nativevoice-terms-of-use/">Terms</a>
       </div>
     </div>
     <Image
@@ -177,7 +182,6 @@ import homeGaming from "../assets/images/qdc-promo.webp";
       class="m-auto rounded-[2rem] shadow-2xl border border-black/5 dark:border-white/10"
     />
   </section>
-  */}
   <section
     class="grid gap-6 justify-items-center text-center px-5 py-16 container mx-auto"
   >
