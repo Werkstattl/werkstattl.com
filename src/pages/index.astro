@@ -170,23 +170,60 @@ import homeSpeech from "../assets/images/pocketaloud-promo.webp";
       </p>
       <div class="actions">
         <a
-          class="btn btn-primary"
+          class="btn btn-primary max-sm:basis-full"
           href="https://play.google.com/store/apps/details?id=com.werkstattl.englisay2"
         >
           <GooglePlay />
           Google Play
         </a>
+        <a
+          class="btn btn-secondary"
+          href="https://pocketaloud.com/"
+          aria-label="PocketAloud website"
+        >
+          <Browser />
+          Website
+        </a>
+        <a
+          class="btn btn-secondary"
+          href="https://github.com/Werkstattl/pocketaloud"
+          aria-label="PocketAloud on GitHub"
+        >
+          <Github />
+          GitHub
+        </a>
       </div>
     </div>
-    <Image
-      src={homeSpeech}
-      width={580}
-      height={725}
-      densities={[1, 1.5]}
-      alt="PocketAloud for Android: 30 voices in 8 languages. A red train follows the shore of an Alpine lake."
-      format="webp"
-      class="m-auto rounded-[2rem] shadow-2xl border border-black/5 dark:border-white/10"
-    />
+    <a
+      href="https://pocketaloud.com/#listen"
+      class="group relative m-auto rounded-[2rem] focus-visible:outline-offset-4"
+      aria-label="Listen to PocketAloud voice samples"
+    >
+      <Image
+        src={homeSpeech}
+        width={580}
+        height={725}
+        densities={[1, 1.5]}
+        alt="PocketAloud for Android: 30 voices in 8 languages. A red train follows the shore of an Alpine lake."
+        format="webp"
+        class="rounded-[2rem] shadow-2xl border border-black/5 dark:border-white/10"
+      />
+      <span class="sample-badge group-hover:underline">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M2 8v4 M6 4v12 M10 2v16 M14 6v8 M18 8v4" />
+        </svg>
+        Voice samples <span aria-hidden="true">↗</span>
+      </span>
+    </a>
   </section>
   <section
     class="grid gap-6 justify-items-center text-center px-5 py-16 container mx-auto"
@@ -250,6 +287,15 @@ import homeSpeech from "../assets/images/pocketaloud-promo.webp";
 
   .actions {
     @apply flex flex-wrap gap-3 justify-center lg:justify-start mt-2;
+  }
+
+  #pocketaloud .btn {
+    @apply max-xl:px-4 max-sm:grow justify-center;
+  }
+
+  .sample-badge {
+    @apply absolute bottom-[2%] right-[5%] inline-flex items-center gap-2 rounded-full bg-white px-3 py-0.5 text-sm font-semibold text-[#132443] shadow-lg;
+    @apply sm:right-[3%] sm:py-1.5 sm:text-base;
   }
 
   .actions-center {
