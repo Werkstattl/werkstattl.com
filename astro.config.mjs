@@ -6,8 +6,8 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://werkstattl.com',
 
-  // The app was renamed from Englisay to NativeVoice; the old URLs are still
-  // referenced by the Play Store listing.
+  // PocketAloud still uses the NativeVoice URLs in installed apps.
+  // Google Play and older versions also link to the original Englisay URLs.
   redirects: {
     '/legal/englisay-privacy': '/legal/nativevoice-privacy/',
     '/legal/englisay-terms-of-use': '/legal/nativevoice-terms-of-use/',
